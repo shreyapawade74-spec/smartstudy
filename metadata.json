@@ -1,0 +1,6 @@
+{
+  "name": "StudyFlow",
+  "description": "A smart study planner for college students with exam countdowns, subject management, automatic timetable generation, task checklists, and dynamic progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
